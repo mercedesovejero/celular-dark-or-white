@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi dispositito celu</title>
+<style>
+    /* 1. Definimos las variables para cada modo (Corrección del typo) */
+@media (prefers-color-scheme: light) {
+    html {
+        --color-background: #f4f4f4; /* Tu gris claro por defecto */
+        --color-text: #333333;       /* Tu gris oscuro para los párrafos */
+        --color-title: #000000;      /* Color para el título */
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    html {
+        --color-background: #121212; /* Fondo oscuro */
+        --color-text: #e0e0e0;       /* Texto claro y suave */
+        --color-title: #ffffff;      /* Título blanco */
+    }
+}
+
+/* 2. Aplicamos las variables al cuerpo de la página */
+body.wrapper {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-background); /* ¡Ahora sí cambia! */
+    color: var(--color-text);
+    font-family: sans-serif;   
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.3s ease, color 0.3s ease; /* Opcional: hace una transición suave */
+}
+
+/* 3. El contenedor de tu publicación */
+.post {
+    width: 100%;            
+    max-width: 680px;       
+    margin: 0 auto;         
+    box-sizing: border-box; 
+    padding: 0;             
+}
+
+/* 4. La imagen */
+.post img {
+    width: 90%;            
+    max-width: 520px;      
+    height: auto;          
+    display: block;        
+    margin: 0 auto 15px;   
+}
+
+/* 5. El título */
+.post .title {
+    width: 90%;            
+    max-width: 520px;      
+    font-size: 24px;       
+    margin: 10px auto 8px; 
+    text-align: left;      
+    color: var(--color-title); /* Usa la variable del título */
+}
+
+/* 6. Los párrafos */
+.post p {
+    width: 90%;            
+    max-width: 520px;      
+    font-size: 16px;       
+    line-height: 1.6;      
+    color: var(--color-text); /* ELIMINADO EL #333333 FIJO: Ahora usa la variable */
+    margin: 0 auto 15px;   
+    text-align: left;      
+}
+
+</style>
+</head>
+<body class="wrapper">
+    <div class="post">
+        <img src="https://cdn.pixabay.com/photo/2023/06/29/12/28/cats-8096304_1280.jpg" alt="">
+        <h1 class="title">Lorem ipsum</h1>
+         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit minus molestias hic inventore excepturi ipsam. Officiis eaque ad, saepe rerum veniam id maxime at possimus facere quidem dolorem asperiores? Blanditiis?</p>
+
+         <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit autem aliquid similique porro culpa quidem qui a. Fugiat quos dolorem inventore, quam id cum, odio laborum necessitatibus, omnis ut nisi!</p>
+    </div>
+    
+</body>
+</html>
